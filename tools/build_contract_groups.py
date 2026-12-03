@@ -17,7 +17,7 @@ import sys
 MOD_ROOT = Path(__file__).resolve().parents[1]
 GROUP_PATH = Path("common/subject_contracts/groups/subject_contract_groups.txt")
 DEFAULT_GAME_ROOT = Path("H:/SteamLibrary/steamapps/common/Crusader Kings III/game")
-UPSTREAM_VERSION = "1.21.0.3"
+UPSTREAM_VERSION = "1.21.1"
 UPSTREAM_SHA256 = "ced24a51651390b6c75d53cc12826987a0bb734bc8b59b1c0a35326c725cdb92"
 OBLIGATION = "ve_religious_protection"
 EXPECTED_GROUPS = (

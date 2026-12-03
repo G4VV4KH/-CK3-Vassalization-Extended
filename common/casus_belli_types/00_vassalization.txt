@@ -25,7 +25,10 @@ vassalization_cb = {
 					has_game_rule = random_conquerors_bonuses
 					has_game_rule = reduced_random_conquerors_bonuses
 				}
-				has_variable = conqueror
+				OR = {
+					has_variable = conqueror
+					has_trait = conqueror
+				}
 			}
 			ai_should_get_conqueror_bonuses = yes
 		}
@@ -35,7 +38,13 @@ vassalization_cb = {
 		}
 		trigger_if = {
 			limit = { government_has_flag = government_is_republic }
-			ai_should_get_conqueror_bonuses = yes
+			OR = {
+				ai_should_get_conqueror_bonuses = yes
+				AND = {
+					has_trait = conqueror
+					NOT = { has_game_rule = no_conquerors_bonuses }
+				}
+			}
 		}
 	}
 
@@ -71,6 +80,10 @@ vassalization_cb = {
 					NOR = {
 						scope:attacker = { has_perk = forced_vassalage_perk }
 						scope:attacker = { ai_should_get_conqueror_bonuses = yes }
+						scope:attacker = {
+							has_trait = conqueror
+							NOT = { has_game_rule = no_conquerors_bonuses }
+						}
 					}
 					is_guelph_or_ghibelline_trigger = no
 				}
@@ -319,7 +332,10 @@ ve_vassalization_low_cb = {
 					has_game_rule = random_conquerors_bonuses
 					has_game_rule = reduced_random_conquerors_bonuses
 				}
-				has_variable = conqueror
+				OR = {
+					has_variable = conqueror
+					has_trait = conqueror
+				}
 			}
 			ai_should_get_conqueror_bonuses = yes
 		}
@@ -329,7 +345,13 @@ ve_vassalization_low_cb = {
 		}
 		trigger_if = {
 			limit = { government_has_flag = government_is_republic }
-			ai_should_get_conqueror_bonuses = yes
+			OR = {
+				ai_should_get_conqueror_bonuses = yes
+				AND = {
+					has_trait = conqueror
+					NOT = { has_game_rule = no_conquerors_bonuses }
+				}
+			}
 		}
 	}
 
@@ -365,6 +387,10 @@ ve_vassalization_low_cb = {
 					NOR = {
 						scope:attacker = { has_perk = forced_vassalage_perk }
 						scope:attacker = { ai_should_get_conqueror_bonuses = yes }
+						scope:attacker = {
+							has_trait = conqueror
+							NOT = { has_game_rule = no_conquerors_bonuses }
+						}
 					}
 					is_guelph_or_ghibelline_trigger = no
 				}
@@ -615,7 +641,10 @@ ve_vassalization_high_cb = {
 					has_game_rule = random_conquerors_bonuses
 					has_game_rule = reduced_random_conquerors_bonuses
 				}
-				has_variable = conqueror
+				OR = {
+					has_variable = conqueror
+					has_trait = conqueror
+				}
 			}
 			ai_should_get_conqueror_bonuses = yes
 		}
@@ -625,7 +654,13 @@ ve_vassalization_high_cb = {
 		}
 		trigger_if = {
 			limit = { government_has_flag = government_is_republic }
-			ai_should_get_conqueror_bonuses = yes
+			OR = {
+				ai_should_get_conqueror_bonuses = yes
+				AND = {
+					has_trait = conqueror
+					NOT = { has_game_rule = no_conquerors_bonuses }
+				}
+			}
 		}
 	}
 
@@ -661,6 +696,10 @@ ve_vassalization_high_cb = {
 					NOR = {
 						scope:attacker = { has_perk = forced_vassalage_perk }
 						scope:attacker = { ai_should_get_conqueror_bonuses = yes }
+						scope:attacker = {
+							has_trait = conqueror
+							NOT = { has_game_rule = no_conquerors_bonuses }
+						}
 					}
 					is_guelph_or_ghibelline_trigger = no
 				}
@@ -911,7 +950,10 @@ ve_vassalization_religious_cb = {
 					has_game_rule = random_conquerors_bonuses
 					has_game_rule = reduced_random_conquerors_bonuses
 				}
-				has_variable = conqueror
+				OR = {
+					has_variable = conqueror
+					has_trait = conqueror
+				}
 			}
 			ai_should_get_conqueror_bonuses = yes
 		}
@@ -921,7 +963,13 @@ ve_vassalization_religious_cb = {
 		}
 		trigger_if = {
 			limit = { government_has_flag = government_is_republic }
-			ai_should_get_conqueror_bonuses = yes
+			OR = {
+				ai_should_get_conqueror_bonuses = yes
+				AND = {
+					has_trait = conqueror
+					NOT = { has_game_rule = no_conquerors_bonuses }
+				}
+			}
 		}
 	}
 
@@ -961,6 +1009,10 @@ ve_vassalization_religious_cb = {
 					NOR = {
 						scope:attacker = { has_perk = forced_vassalage_perk }
 						scope:attacker = { ai_should_get_conqueror_bonuses = yes }
+						scope:attacker = {
+							has_trait = conqueror
+							NOT = { has_game_rule = no_conquerors_bonuses }
+						}
 					}
 					is_guelph_or_ghibelline_trigger = no
 				}

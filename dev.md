@@ -1,5 +1,9 @@
 # Vassalization Extended development
 
+## 0.2.5 for CK3 1.21.1
+
+Applied the CK3 1.21.1 conqueror eligibility, republic and struggle-target rules to all four vassalization wars. The mod retains its tier and religious-protection options. The release was checked by static comparison with the installed game.
+
 ## 0.2.4 for CK3 1.21.0.3
 
 The contract overlay preserves all 24 Florin groups and adds religious protection at the end of the 14 vassal groups. The four CB variants inherit Florin's declaration rules and shared AI scoring. Native tests verified a merchant subject contract, a religious vassalization victory and preservation of the granted rights after conversion.

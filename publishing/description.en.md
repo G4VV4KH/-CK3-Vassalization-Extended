@@ -2,7 +2,7 @@
 
 ## At a glance
 
-- 🟢 **Version 0.2.4** · Targets CK3 **1.21.0.3**.
+- 🟢 **Version 0.2.5** · Targets CK3 **1.21.1**.
 - 🟢 **Standalone:** no other mod required.
 - 🟢 **Forced Vassalization has no target county limit.**
 - 🟢 **Four peace terms in one expandable Vassalization group.**
