@@ -18,7 +18,7 @@ from verify_source import TOKEN, parse, sha
 ROOT = Path(__file__).resolve().parents[1]
 CB_PATH = Path("common/casus_belli_types/00_vassalization.txt")
 GUI_PATH = Path("gui/interaction_declare_war.gui")
-GUI_UPSTREAM_SHA256 = "b0703faef1b1162e3a41d6de3fc6415ad5f1cb23edbd353e1526d7ac54b9d527"
+GUI_UPSTREAM_SHA256 = "611523e55f40508aa46d39297a0697690f74acfc8a0f497fe0f6b9f078b912b6"
 PROFILES = {
     "vassalization_cb": ("default", Decimal("1"), Decimal("3")),
     "ve_vassalization_low_cb": ("low", Decimal("0.75"), Decimal("2.25")),

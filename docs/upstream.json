@@ -1,6 +1,7 @@
 {
-  "game_version": "1.21.1",
+  "game_version": "1.21.2",
   "source": "common/casus_belli_types/00_vassalization.txt",
   "cb_sha256": "18dd2ca640c5cf78e278bb82f7cfd60a10427a578afe2542b97a2d09129abd26",
-  "change": "All four CBs inherit the Florin 1.21.1 conqueror trait and bonus-rule gates for attackers, republics and struggle targets. County-cap removal, peace terms, costs and AI preferences are preserved."
+  "declare_war_gui_sha256": "611523e55f40508aa46d39297a0697690f74acfc8a0f497fe0f6b9f078b912b6",
+  "change": "The declaration window uses the CK3 1.21.2 warfare automation toggle. The four war options, eligibility rules, costs and AI preferences are unchanged."
 }

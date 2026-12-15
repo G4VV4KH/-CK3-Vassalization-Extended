@@ -1,5 +1,9 @@
 # Vassalization Extended development
 
+## 0.2.6 for CK3 1.21.2
+
+Updated for CK3 1.21.2. Restored the warfare automation button in the Declare War window. The four vassalization options and their costs are unchanged.
+
 ## 0.2.5 for CK3 1.21.1
 
 Applied the CK3 1.21.1 conqueror eligibility, republic and struggle-target rules to all four vassalization wars. The mod retains its tier and religious-protection options. The release was checked by static comparison with the installed game.
